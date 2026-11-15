@@ -1,4 +1,26 @@
-export const posts = [
+import { seoulLowRiseHomes } from "./articles/seoul-low-rise-homes";
+
+type Source = { title: string; url: string };
+
+export type Post = {
+  slug: string;
+  title: string;
+  excerpt: string;
+  category: string;
+  date: string;
+  isoDate: string;
+  readTime: string;
+  language?: string;
+  sections: {
+    title: string;
+    paragraphs: string[];
+    sources?: Source[];
+    table?: { headers: string[]; rows: [string, ...(string | Source[])[]][] };
+  }[];
+};
+
+export const posts: Post[] = [
+  seoulLowRiseHomes,
   { slug: "the-quiet-craft", title: "The quiet craft of making things simple", excerpt: "Simplicity isn’t where a project begins. It’s what remains after the hard decisions and careful edits.", category: "Engineering", date: "August 12, 2026", isoDate: "2026-08-12", readTime: "4 min", sections: [
     { title: "Simple is something you arrive at", paragraphs: ["A first draft of a system is usually a map of everything we don’t understand yet. There are extra switches, provisional names, and abstractions that promise to be useful later. That isn’t a failure. It is part of finding the shape of the problem.", "The mistake is treating that first shape as permanent. Simplicity arrives through a second pass: looking at what the system actually needs to do, and removing the parts that only describe what it might do someday."] },
     { title: "Make the ordinary path obvious", paragraphs: ["I try to start with a question: can someone follow the most common request without jumping between six files? A small amount of repetition can be a good trade if it makes the answer easier to find.", "Give the important operations plain names. Put related decisions close together. Keep the boundary between a request, a business rule, and a storage operation visible. These are small choices, but their effect accumulates."] },
