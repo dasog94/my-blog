@@ -1,4 +1,5 @@
 import { seoulLowRiseHomes } from "./articles/seoul-low-rise-homes";
+import { whyWallStreetFearsAi } from "./articles/why-wall-street-fears-ai";
 
 type Source = { title: string; url: string };
 
@@ -13,6 +14,7 @@ export type Post = {
   language?: string;
   sections: {
     title: string;
+    headingLevel?: 3;
     paragraphs: string[];
     sources?: Source[];
     table?: { headers: string[]; rows: [string, ...(string | Source[])[]][] };
@@ -20,6 +22,7 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  whyWallStreetFearsAi,
   {
     "slug": "technology-capitalism-real-economy",
     "title": "기술 자본주의는 무엇을 효율화해야 하는가",

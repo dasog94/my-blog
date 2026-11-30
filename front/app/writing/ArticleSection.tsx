@@ -3,10 +3,12 @@ import type { Post } from "../posts";
 type Section = Post["sections"][number];
 
 export function ArticleSection({ section }: { section: Section }) {
-  const { title, paragraphs, table, sources } = section;
+  const { title, headingLevel, paragraphs, table, sources } = section;
   return (
     <section>
-      {title && <h2>{title}</h2>}
+      {title && (headingLevel === 3 ? (
+        <h3 className="mb-4 font-serif text-xl leading-snug">{title}</h3>
+      ) : <h2>{title}</h2>)}
       {paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
       {table && (
         <div className="overflow-x-auto" role="region" aria-label={title} tabIndex={0}>
