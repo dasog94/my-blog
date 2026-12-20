@@ -3,7 +3,7 @@ import type { Post } from "../posts";
 export const openLlmOpenCloud: Post = {
   slug: "open-llm-open-cloud",
   title: "오픈 LLM과 오픈 클라우드는 어떻게 반도체 기업의 빅테크 의존도를 낮추고 협상력을 높이는가",
-  excerpt: "공장이 정비 AI를 주문할 때 특정 GPU 대신 응답 속도를 요구하면 누가 새로 입찰할 수 있을까. 견적 요청서 한 줄에서 시작해 삼성전자와 SK하이닉스의 HBM 공급 계약까지 따라가 본다.",
+  excerpt: "삼성전자와 SK하이닉스가 오픈 LLM과 오픈 클라우드로 HBM 판로를 넓히면 소수 빅테크의 주문에 덜 의존할 수 있다. 새 고객의 주문이 최소 구매량과 증설 비용을 협상할 때 어떻게 힘이 되는지 살펴본다.",
   category: "Economy",
   date: "December 20, 2026",
   isoDate: "2026-12-20",
