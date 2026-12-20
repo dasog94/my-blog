@@ -2,7 +2,7 @@ import type { Post } from "../posts";
 
 export const openLlmOpenCloud: Post = {
   slug: "open-llm-open-cloud",
-  title: "미국이 만든 AI를 누가 팔 것인가",
+  title: "오픈 LLM과 오픈 클라우드는 어떻게 반도체 기업의 협상력을 높이는가",
   excerpt: "삼성전자와 SK하이닉스가 공장에 정비 AI를 직접 판다면 가격표에 무엇을 적을까. 오픈 LLM과 오픈 클라우드가 공급자의 협상력을 바꾸는 과정을 따라가 본다.",
   category: "Economy",
   date: "December 20, 2026",
