@@ -3,11 +3,11 @@ import type { Post } from "../posts";
 export const openLlmOpenCloud: Post = {
   slug: "open-llm-open-cloud",
   title: "오픈 LLM과 오픈 클라우드는 어떻게 공급자의 협상력을 키우는가",
-  excerpt: "AI와 클라우드의 고객 접점을 소수 기업이 장악할 때, 공개 모델과 옮길 수 있는 클라우드는 하위 공급자에게 다른 거래 경로를 열어 준다.",
+  excerpt: "공개 모델과 옮길 수 있는 클라우드가 공급자에게 어떻게 다른 거래 경로를 열어 주는지, 가비아·베슬AI와 업스테이지 사례로 살펴본다.",
   category: "Economy",
   date: "December 20, 2026",
   isoDate: "2026-12-20",
-  readTime: "7 min",
+  readTime: "9 min",
   language: "ko",
   sections: [
     {
@@ -51,6 +51,30 @@ export const openLlmOpenCloud: Post = {
       ],
       sources: [
         { title: "CNCF, 쿠버네티스 소프트웨어 적합성 인증", url: "https://www.cncf.io/training/certification/software-conformance/" }
+      ]
+    },
+    {
+      title: "가비아와 베슬AI가 공공기관에 AI를 공급하는 방식",
+      paragraphs: [
+        "국내 독립 클라우드 사업자 가비아는 2025년 11월 공공기관 전용 클라우드에서 베슬AI와 함께 구축한 AI 플랫폼을 출시했다. 가비아는 GPU와 클라우드 인프라를 제공하고, 국내 스타트업 베슬AI는 모델을 학습·배포·운영하는 기술을 맡았다. 공공기관은 공개 모델 템플릿으로 개발을 시작할 수 있고, 전처리·학습·배포 단계는 각각 컨테이너로 구성된다.",
+        "가비아는 GPU에 개발·운영 환경을 얹어 공공기관에 제안할 수 있게 됐다. 베슬AI는 가비아의 공공 클라우드를 통해 자사 운영 기술을 공급할 경로를 얻었다. 같은 운영 기술을 여러 인프라에 공급할 수 있다면 베슬AI는 다음 계약에서도 특정 클라우드 한 곳에 덜 의존하게 된다. 공공기관이 나중에 운영사를 바꿀 수 있는지는 학습 결과와 실행 설정을 내보내 다른 환경에서 재현할 수 있는지에 달려 있다."
+      ],
+      sources: [
+        { title: "베슬AI, 가비아와 클라우드 AI 플랫폼 공동 구축 발표 (2025)", url: "https://vessl.ai/ko/blog/partnership-gabia-public-sector" },
+        { title: "가비아, 공공기관 전용 AI 플랫폼 출시 (2025)", url: "https://www.gabia.com/gabia_notice/new_view.php?seq_no=40461" },
+        { title: "가비아, AI 플랫폼의 모델 템플릿과 컨테이너 배포 기능", url: "https://www.gov-gabiacloud.com/ai_platform/" }
+      ]
+    },
+    {
+      title: "업스테이지의 공개 모델을 운영하는 여러 경로",
+      paragraphs: [
+        "국내 AI 스타트업 업스테이지는 Solar Open 100B의 가중치를 허깅페이스에 공개하고, vLLM으로 직접 실행하는 방법을 안내한다. 별도의 추론 서비스 사업자인 프렌들리AI는 같은 모델을 전용 GPU에 배포하는 상품과 고객 환경에서 실행하는 컨테이너를 제공한다. 고객은 같은 모델을 기준으로 직접 운영할 때와 외부에 맡길 때의 비용과 지원 조건을 비교할 수 있다.",
+        "업스테이지는 자체 API 밖에서도 모델을 배포할 경로를 얻고, 프렌들리AI는 모델 운영과 기술 지원으로 거래를 만들 수 있다. 가중치에는 업스테이지의 별도 라이선스가 적용되며, 파생 모델을 배포할 때는 Solar 표기 조건이 붙는다. 공급자에게 남는 협상력은 이렇게 공개된 파일에 접근할 수 있는지, 그 파일을 어떤 조건에서 운영하고 배포할 수 있는지에 달려 있다."
+      ],
+      sources: [
+        { title: "업스테이지, Solar Open 100B 모델 카드와 직접 실행 안내", url: "https://huggingface.co/upstage/Solar-Open-100B" },
+        { title: "업스테이지, Solar Open 100B 가중치 라이선스", url: "https://huggingface.co/upstage/Solar-Open-100B/blob/main/LICENSE" },
+        { title: "프렌들리AI, Solar Open 100B 전용 엔드포인트와 컨테이너", url: "https://friendli.ai/models/upstage/Solar-Open-100B" }
       ]
     },
     {
