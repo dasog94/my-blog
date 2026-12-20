@@ -1,3 +1,4 @@
+import { openLlmOpenCloud } from "./articles/open-llm-open-cloud";
 import { seoulLowRiseHomes } from "./articles/seoul-low-rise-homes";
 import { whyWallStreetFearsAi } from "./articles/why-wall-street-fears-ai";
 
@@ -22,6 +23,7 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  openLlmOpenCloud,
   whyWallStreetFearsAi,
   {
     "slug": "technology-capitalism-real-economy",
